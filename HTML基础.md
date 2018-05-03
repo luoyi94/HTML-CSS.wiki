@@ -6,14 +6,14 @@ JS代码：主要控制网页的行为    JavaScript客户端脚本语言<script
 1. HTML简介
 HTML是一种规范，一直标准，编写网页的一种标准。
 用来显示网页的不同效果、不同部分。
-<!--
-<html>
-   <head>头部     
-   <title>纯文本显示</title>
-   </head>
-   <body>网页正文</body>
-</html>
--->
+
+`<html>`
+   `<head>头部     `
+   `<title>纯文本显示</title>`
+   `</head>`
+   `<body>网页正文</body>`
+`</html>`
+
 1<html></html>标记含义：说明浏览器用什么格式（图片、视频）来编译。
 2<head></head>标记含义：说明浏览器使用什么字符集显示（GB2312简体中文、BIG5繁体中文 utf-8多国语言）
 <meta http-equiv="content-type" content="text/html";charset="utf-8">
