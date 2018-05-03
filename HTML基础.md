@@ -1,14 +1,14 @@
 # HTML基础
-Html代码：主要控制网页的结构  超文本标注语言
+html代码：主要控制网页的结构  超文本标注语言
 CSS代码：主要控制网页的外观   层叠样式表 <style>
 JS代码：主要控制网页的行为    JavaScript客户端脚本语言<script>
 请求的是：Html文件，Apache直接返回文件；。PHP文件，PHP程序来处理
-1. HTML简介
+## 1. HTML简介
 HTML是一种规范，一直标准，编写网页的一种标准。
 用来显示网页的不同效果、不同部分。
 
 `<html>`
-   `<head>头部     `
+   `<head>头部`
    `<title>纯文本显示</title>`
    `</head>`
    `<body>网页正文</body>`
