@@ -7,8 +7,10 @@ JS代码：主要控制网页的行为    JavaScript客户端脚本语言<script
 HTML是一种规范，一直标准，编写网页的一种标准。
 用来显示网页的不同效果、不同部分。
 
-`<html>`
-   `<head>头部`
+`<html>`  
+
+   `<head>头部`  
+
    `<title>纯文本显示</title>`
    `</head>`
    `<body>网页正文</body>`
