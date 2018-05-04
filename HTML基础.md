@@ -1,4 +1,5 @@
 # HTML基础
+<pre>
 html代码：主要控制网页的结构  超文本标注语言
 CSS代码：主要控制网页的外观   层叠样式表 `<style>`
 JS代码：主要控制网页的行为    JavaScript客户端脚本语言`<script>`
@@ -92,3 +93,4 @@ Width:滚动宽度；Height:滚动高度；bgColor:滚动背景色；scrollAmoun
 
 图片标记 图文混排
 `<img src=”相对网页路径” width=”宽度” heigh=”高度” border=”边框” align=”水平对齐” hspace 与文字之间的水平距离 vspace与文字垂直距离>`
+</pre>
