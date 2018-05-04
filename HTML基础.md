@@ -1,32 +1,30 @@
 # HTML基础
 <pre>
 html代码：主要控制网页的结构  超文本标注语言
-CSS代码：主要控制网页的外观   层叠样式表 `<style>`
-JS代码：主要控制网页的行为    JavaScript客户端脚本语言`<script>`
+CSS代码：主要控制网页的外观   层叠样式表 <style>
+JS代码：主要控制网页的行为    JavaScript客户端脚本语言<script>
 请求的是：Html文件，Apache直接返回文件；。PHP文件，PHP程序来处理
+</pre>
 ## 1. HTML简介
+<pre>
 HTML是一种规范，一直标准，编写网页的一种标准。
 用来显示网页的不同效果、不同部分。
 
-`<html>`  
-
-   `<head>头部`  
-
-   `<title>纯文本显示</title>`  
-
-   `</head>`  
-
-   `<body>网页正文</body>`  
-
-`</html>`  
+<html>
+   <head>头部 
+   <title>纯文本显示</title>  
+   </head> 
+   <body>网页正文</body>  
+</html>  
 
 
-1`<html></html>`标记含义：说明浏览器用什么格式（图片、视频）来编译。
-2`<head></head>`标记含义：说明浏览器使用什么字符集显示（GB2312简体中文、BIG5繁体中文 utf-8多国语言）
-`<meta http-equiv="content-type" content="text/html";charset="utf-8">`
+(1)<html></html>标记含义：说明浏览器用什么格式（图片、视频）来编译。
+(2)<head></head>标记含义：说明浏览器使用什么字符集显示（GB2312简体中文、BIG5繁体中文 utf-8多国语言）
+<meta http-equiv="content-type" content="text/html";charset="utf-8">
 翻译汉字：conte-type内容类型 content详细内容介绍 charset控制汉字如何显示的字符集
-3`<body></body`>显示内容，能看见。
-1. html 标签格式
+(3)<body></body>显示内容，能看见。
+</pre>
+## 2. html 标签格式
 1双边标记：由开始和结束标记组成，内容放在之间 <标签 属性1=”值1” 属性2=”值2”>内容</标签> 
 2单边标记：只有开始标记，没有结束标记。<标签 属性1=”值1” 属性2=”值2”> 一般没有内容 </br> 特殊功能
  HTML 标签编写规范
